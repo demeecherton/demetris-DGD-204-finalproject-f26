@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1624462905933616297}
   - component: {fileID: 4576323523100931212}
   - component: {fileID: 4102819742152520338}
+  - component: {fileID: 5164753905595097144}
   m_Layer: 0
   m_Name: Projectile
   m_TagString: Untagged
@@ -120,3 +121,16 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &5164753905595097144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5796882176220942786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf4aed07c4b2ebb40b6329db67383583, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileManager
+  gm: {fileID: 0}

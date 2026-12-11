@@ -2,7 +2,7 @@
 - Project name: final project
 - Unity version: Unity 6000.6.0f1
 - Active game object:
-  - Name: Square
+  - Name: Projectile
   - Tag: Untagged
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->

@@ -31,4 +31,14 @@ public class WASD_NewInputSystem : MonoBehaviour
         //tell the triangle to move
         transform.position += position;
     }
+
+    //destroy the enemy on trigger enter
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        //destroy whatever the projectile runs into
+        Destroy(collision.gameObject);
+
+        //recreate the object i just destroyed
+        gm.Respawn();
+    }
 }
